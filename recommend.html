@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recommend - Lumina Library</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="container navbar-container">
+            <a href="index.html" class="logo"><i class="fas fa-book-open"></i> Lumina Library</a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="catalogue.html" class="nav-link">Catalogue</a></li>
+                <li><a href="borrow.html" class="nav-link">Borrow</a></li>
+                <li><a href="return.html" class="nav-link">Return</a></li>
+                <li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+                <li><a href="recommend.html" class="nav-link active">Recommend</a></li>
+                <li><a href="register.html" class="btn btn-primary" style="padding: 8px 16px;">Sign Up</a></li>
+            </ul>
+            <div style="display: flex; gap: 15px; align-items: center;">
+                <button class="theme-toggle" id="theme-toggle"><i class="fas fa-moon"></i></button>
+                <button class="hamburger" id="hamburger"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container section"
+        style="display: flex; justify-content: center; align-items: center; min-height: calc(100vh - 200px);">
+        <div class="card animate-fade-up" style="max-width: 600px; width: 100%;">
+            <h2 class="section-title" style="margin-bottom: 30px;">Recommend a Book</h2>
+            <p style="text-align: center; color: var(--text-muted); margin-bottom: 30px;">Help us grow our collection!
+                Suggest a book you'd like to see in our library.</p>
+
+            <form id="recommend-form">
+                <div class="form-group">
+                    <label class="form-label">Book Title</label>
+                    <input type="text" class="form-input" placeholder="e.g. Sapiens" required>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">Author</label>
+                    <input type="text" class="form-input" placeholder="e.g. Yuval Noah Harari" required>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">Why do you recommend this?</label>
+                    <textarea id="recommend-text" class="form-textarea" rows="4" maxlength="200"
+                        placeholder="Tell us briefly why this book is great..." required
+                        style="resize: vertical; min-height: 100px; width: 100%; padding: 12px 16px; background: rgba(255,255,255,0.5); border: 1px solid var(--glass-border); border-radius: var(--radius-md); font-family: inherit; color: var(--text-main);"></textarea>
+                    <div style="text-align: right; font-size: 0.8rem; color: var(--text-muted); margin-top: 5px;">
+                        <span id="char-count">0</span>/200 characters
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 20px;">
+                    Submit Recommendation
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <footer class="staff-footer">
+        GOKUL S <span>||</span> CSE B <span>||</span> 2117240020107
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Borrow Book - Lumina Library</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="container navbar-container">
+            <a href="index.html" class="logo"><i class="fas fa-book-open"></i> Lumina Library</a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="catalogue.html" class="nav-link">Catalogue</a></li>
+                <li><a href="borrow.html" class="nav-link active">Borrow</a></li>
+                <li><a href="return.html" class="nav-link">Return</a></li>
+                <li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+                <li><a href="recommend.html" class="nav-link">Recommend</a></li>
+                <li><a href="register.html" class="btn btn-primary" style="padding: 8px 16px;">Sign Up</a></li>
+            </ul>
+            <div style="display: flex; gap: 15px; align-items: center;">
+                <button class="theme-toggle" id="theme-toggle"><i class="fas fa-moon"></i></button>
+                <button class="hamburger" id="hamburger"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container section"
+        style="display: flex; justify-content: center; align-items: center; min-height: calc(100vh - 200px);">
+        <div class="card animate-fade-up" style="max-width: 500px; width: 100%;">
+            <h2 class="section-title" style="margin-bottom: 30px;">Request to Borrow</h2>
+
+            <form id="borrow-form">
+                <div class="form-group">
+                    <label class="form-label">Select Book</label>
+                    <select id="borrow-book-select" class="form-select" required>
+                        <option value="" disabled selected>Choose a book...</option>
+                        <!-- Dynamic Options via JS -->
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">Borrow Date</label>
+                    <input type="date" id="borrow-date" class="form-input" required>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">Return Date</label>
+                    <input type="date" id="return-date" class="form-input" required>
+                    <small id="date-error" style="color: var(--accent-color); font-size: 0.8rem; display: none;">Return
+                        date must be after borrow date</small>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 20px;">
+                    Confirm Request
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <footer class="staff-footer">
+        GOKUL S <span>||</span> CSE B <span>||</span> 2117240020107
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

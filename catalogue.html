@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catalogue - Lumina Library</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="container navbar-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-book-open"></i> Lumina Library
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="catalogue.html" class="nav-link active">Catalogue</a></li>
+                <li><a href="borrow.html" class="nav-link">Borrow</a></li>
+                <li><a href="return.html" class="nav-link">Return</a></li>
+                <li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+                <li><a href="recommend.html" class="nav-link">Recommend</a></li>
+                <li><a href="register.html" class="btn btn-primary" style="padding: 8px 16px;">Sign Up</a></li>
+            </ul>
+            <div style="display: flex; gap: 15px; align-items: center;">
+                <button class="theme-toggle" id="theme-toggle"><i class="fas fa-moon"></i></button>
+                <button class="hamburger" id="hamburger"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container section">
+        <div class="card animate-fade-up">
+            <div
+                style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px; margin-bottom: 30px;">
+                <h2 class="section-title" style="text-align: left; margin: 0;">📚 Book Catalogue</h2>
+                <div class="input-group" style="position: relative; width: 100%; max-width: 400px;">
+                    <i class="fas fa-search"
+                        style="position: absolute; left: 16px; top: 50%; transform: translateY(-50%); color: var(--text-muted);"></i>
+                    <input type="text" id="catalogue-search" class="form-input" style="padding-left: 45px;"
+                        placeholder="Search by title, author, or category...">
+                </div>
+            </div>
+
+            <div class="table-container">
+                <table class="styled-table" id="books-table">
+                    <thead>
+                        <tr>
+                            <th>Book ID</th>
+                            <th>Title</th>
+                            <th>Author</th>
+                            <th>Category</th>
+                            <th>Rating</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="books-table-body">
+                        <!-- Content inserted via JS -->
+                    </tbody>
+                </table>
+            </div>
+
+            <div id="no-results" style="text-align: center; padding: 40px; display: none;">
+                <img src="https://cdn-icons-png.flaticon.com/512/6134/6134065.png" alt="No data"
+                    style="width: 100px; margin-bottom: 20px; opacity: 0.6;">
+                <p style="color: var(--text-muted);">No books found matching your search. Try "Great Gatsby".</p>
+            </div>
+        </div>
+    </div>
+
+    <footer class="staff-footer">
+        GOKUL S <span>||</span> CSE B <span>||</span> 2117240020107
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

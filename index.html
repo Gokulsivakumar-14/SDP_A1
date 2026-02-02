@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina Library | Modern Details</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container navbar-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-book-open"></i> Lumina Library
+            </a>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="catalogue.html" class="nav-link">Catalogue</a></li>
+                <li><a href="borrow.html" class="nav-link">Borrow</a></li>
+                <li><a href="return.html" class="nav-link">Return</a></li>
+                <li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+                <li><a href="recommend.html" class="nav-link">Recommend</a></li>
+                <li><a href="register.html" class="btn btn-primary" style="padding: 8px 16px;">Sign Up</a></li>
+            </ul>
+
+            <div style="display: flex; gap: 15px; align-items: center;">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="container section">
+        <div class="card animate-fade-up"
+            style="text-align: center; padding: 60px 20px; background: linear-gradient(135deg, rgba(99, 102, 241, 0.1), rgba(13, 148, 136, 0.1));">
+            <h1 style="font-size: 3rem; font-weight: 800; margin-bottom: 20px;">Welcome to Lumina Library</h1>
+            <p
+                style="font-size: 1.2rem; margin-bottom: 30px; color: var(--text-muted); max-width: 600px; margin-left: auto; margin-right: auto;">
+                Experience the future of knowledge management. A modern, seamless, and aesthetically pleasing way to
+                explore your favorite books.
+            </p>
+            <div style="display: flex; justify-content: center; gap: 15px; flex-wrap: wrap;">
+                <a href="catalogue.html" class="btn btn-primary"><i class="fas fa-search"></i> Browse Catalogue</a>
+                <a href="register.html" class="btn btn-outline">Join Now</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- New Arrivals Section -->
+    <section class="container section">
+        <h2 class="section-title">✨ New Arrivals</h2>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px;">
+            <!-- Card 1 -->
+            <div class="card">
+                <div
+                    style="height: 180px; background: #ddd; border-radius: var(--radius-sm); margin-bottom: 16px; background-image: url('https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&q=80&w=800'); background-size: cover; background-position: center;">
+                </div>
+                <h3>The Midnight Library</h3>
+                <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 12px;">Matt Haig</p>
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <span class="badge success">Available</span>
+                    <button class="btn btn-outline" style="padding: 6px 12px; font-size: 0.8rem;">Details</button>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="card">
+                <div
+                    style="height: 180px; background: #ddd; border-radius: var(--radius-sm); margin-bottom: 16px; background-image: url('https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&q=80&w=800'); background-size: cover; background-position: center;">
+                </div>
+                <h3>Atomic Habits</h3>
+                <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 12px;">James Clear</p>
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <span class="badge warning">Issued</span>
+                    <button class="btn btn-outline" style="padding: 6px 12px; font-size: 0.8rem;">Details</button>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="card">
+                <div
+                    style="height: 180px; background: #ddd; border-radius: var(--radius-sm); margin-bottom: 16px; background-image: url('https://images.unsplash.com/photo-1589820296156-2454bb8a4292?auto=format&fit=crop&q=80&w=800'); background-size: cover; background-position: center;">
+                </div>
+                <h3>Invisible Man</h3>
+                <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 12px;">Ralph Ellison</p>
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <span class="badge success">Available</span>
+                    <button class="btn btn-outline" style="padding: 6px 12px; font-size: 0.8rem;">Details</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Section -->
+    <section class="container section" style="padding-bottom: 80px;">
+        <h2 class="section-title">🔥 Trending Now</h2>
+        <div class="card">
+            <div
+                style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--glass-border); padding-bottom: 15px; margin-bottom: 15px;">
+                <div>
+                    <h4 style="margin-bottom: 4px;">Project Hail Mary</h4>
+                    <span style="color: var(--text-muted); font-size: 0.9rem;">Andy Weir</span>
+                </div>
+                <div style="color: #f59e0b;">
+                    <i class="fas fa-star"></i> 4.9
+                </div>
+            </div>
+
+            <div
+                style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--glass-border); padding-bottom: 15px; margin-bottom: 15px;">
+                <div>
+                    <h4 style="margin-bottom: 4px;">Dune</h4>
+                    <span style="color: var(--text-muted); font-size: 0.9rem;">Frank Herbert</span>
+                </div>
+                <div style="color: #f59e0b;">
+                    <i class="fas fa-star"></i> 4.8
+                </div>
+            </div>
+
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+                <div>
+                    <h4 style="margin-bottom: 4px;">Thinking, Fast and Slow</h4>
+                    <span style="color: var(--text-muted); font-size: 0.9rem;">Daniel Kahneman</span>
+                </div>
+                <div style="color: #f59e0b;">
+                    <i class="fas fa-star"></i> 4.7
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Staff Footer -->
+    <footer class="staff-footer">
+        GOKUL S <span>||</span> CSE B <span>||</span> 2117240020107
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
